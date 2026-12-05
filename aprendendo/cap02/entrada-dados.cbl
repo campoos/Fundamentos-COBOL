@@ -24,7 +24,7 @@
       *Alguns tipos para decorar:
       *A -> Digita valores de A a Z
       *9 -> Valores de 0 a 9
-      *X -> Aceita qualquer porra
+      *X -> Aceita qualquer caractere
       *...(00) -> Quantidade de caracteres reservadas aquele tipo
       *Se eu simplesmente coloco 9, so vou poder digitar um numero
       *Se eu simplesmente coloco A, so pode uma unidade de letra
